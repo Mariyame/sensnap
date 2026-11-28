@@ -10,6 +10,8 @@ sensnap/
 │   └── e2e/                 # Playwright end-to-end tests (real browser, real build)
 └── src/
     ├── app/                 # Next.js App Router: routes, layouts, SEO files
+    │   ├── (marketing)/     #   Public pages with the site header and footer: / (landing)
+    │   ├── (app)/           #   App screens with the app header: /learn, /learn/example
     │   ├── layout.tsx       #   Root layout: fonts, default metadata, skip link, JSON-LD
     │   ├── globals.css      #   Tailwind + design tokens
     │   ├── robots.ts        #   → /robots.txt
@@ -18,9 +20,15 @@ sensnap/
     │   └── icon.svg         #   → favicon
     ├── components/
     │   ├── ui/              # Design-system components (Button, Heading, Badge…)
-    │   └── brand/           # Brand assets as components (Logo)
+    │   ├── brand/           # Brand assets as components (Logo)
+    │   ├── icons/           # Line icons
+    │   └── layout/          # Site header, site footer, app header
     ├── config/              # Site-wide settings (name, URL, public routes)
     ├── features/            # One folder per product feature (see features/README.md)
+    │   ├── landing/         #   Sections of the landing page
+    │   ├── text-input/      #   Step 1: choose how to bring the text in
+    │   ├── word-selection/  #   Step 2: the text with selectable expressions
+    │   └── meaning-result/  #   Step 3: meaning, example, illustration, audio, video
     ├── lib/                 # Framework-agnostic helpers
     │   ├── seo/             #   Metadata and structured-data helpers
     │   └── utils/           #   Small utilities (cn)
@@ -43,6 +51,8 @@ Components are **server components by default**: they render on the server and s
 JavaScript to the browser, which is faster and better for SEO. Add `'use client'` at the top of
 a file only when it needs state, effects or browser events — and keep that file as small as
 possible (for example the word-selection area, not the whole page).
+
+Folders in brackets, like `(app)`, are route groups: they share a layout without adding to the URL.
 
 ## Where new things go
 

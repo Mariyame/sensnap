@@ -3,7 +3,7 @@
  *
  * Add an entry here each time a page is implemented: the sitemap is
  * generated from this list, so a page missing from it will not be submitted
- * to search engines. Keep it empty until the page really exists.
+ * to search engines.
  */
 
 export type PublicRoute = {
@@ -15,5 +15,7 @@ export type PublicRoute = {
 };
 
 export const publicRoutes: PublicRoute[] = [
-  // { path: '/', changeFrequency: 'monthly', priority: 1 },
+  { path: '/', changeFrequency: 'monthly', priority: 1 },
+  { path: '/learn', changeFrequency: 'monthly', priority: 0.8 },
+  { path: '/learn/example', changeFrequency: 'monthly', priority: 0.6 },
 ];

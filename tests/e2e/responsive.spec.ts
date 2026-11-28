@@ -5,9 +5,7 @@ import { expect, test } from '@playwright/test';
  * Add each new page to `pages` once it exists: the test then checks that it
  * never scrolls sideways, on any screen size.
  */
-const pages: string[] = [
-  // '/',
-];
+const pages = ['/', '/learn', '/learn/example'];
 
 for (const path of pages) {
   test(`${path} has no horizontal scroll`, async ({ page }) => {
@@ -21,9 +19,8 @@ for (const path of pages) {
   });
 }
 
-// No page exists yet, so the 404 page (which uses the root layout) is checked.
 test('the viewport is set for mobile devices', async ({ page }) => {
-  await page.goto('/this-page-does-not-exist');
+  await page.goto('/');
 
   await expect(page.locator('meta[name="viewport"]')).toHaveAttribute(
     'content',

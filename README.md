@@ -19,8 +19,13 @@ cp .env.example .env.local
 npm run dev            # http://localhost:3000
 ```
 
-There are no pages yet: the project currently holds the design system, SEO setup and tests.
-Visiting `/` shows the 404 page until the first page is added.
+Pages:
+
+| Route            | Screen                                                        |
+| ---------------- | ------------------------------------------------------------- |
+| `/`              | Landing page                                                  |
+| `/learn`         | Start: type, paste, snap or upload a text                     |
+| `/learn/example` | Meaning in context, on an example story (until the LLM is connected) |
 
 ## Scripts
 

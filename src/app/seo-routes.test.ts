@@ -17,6 +17,12 @@ describe('robots.txt', () => {
 });
 
 describe('sitemap.xml', () => {
+  it('lists every public page', () => {
+    const urls = sitemap().map((entry) => new URL(entry.url).pathname);
+
+    expect(urls).toEqual(['/', '/learn', '/learn/example']);
+  });
+
   it('lists only absolute URLs on the site', () => {
     for (const entry of sitemap()) {
       expect(entry.url.startsWith(siteConfig.url)).toBe(true);
