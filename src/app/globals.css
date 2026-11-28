@@ -1,0 +1,88 @@
+@import 'tailwindcss';
+
+/*
+ * Sensnap design tokens.
+ * Every colour, font and radius used in the app is declared here, then
+ * used through Tailwind classes: bg-paper, text-ink, bg-highlight, font-display…
+ * Never hard-code a hex value in a component — add a token here instead.
+ * Full reference: docs/DESIGN-SYSTEM.md
+ */
+@theme {
+  /* Ink: main text and dark surfaces */
+  --color-ink: #1b2430;
+  --color-ink-soft: #2e3440;
+
+  /* Paper: backgrounds */
+  --color-paper: #fbfaf6;
+  --color-surface: #ffffff;
+  --color-sand: #f4f2ec;
+  --color-sand-strong: #f1eee4;
+
+  /* Lines and borders */
+  --color-line: #e6e2d6;
+  --color-line-strong: #d9d4c5;
+
+  /* Secondary text (both pass WCAG AA on paper and surface) */
+  --color-muted: #4a5462;
+  --color-subtle: #5a6472;
+
+  /* Highlight: the selected word, the brand's signature */
+  --color-highlight: #ffd84d;
+  --color-highlight-soft: #fff8dc;
+  --color-highlight-tint: #fff1c2;
+  --color-highlight-ink: #7a4a00;
+
+  /* Accent: links, clues, information */
+  --color-accent: #3b4cca;
+  --color-accent-strong: #2a3699;
+  --color-accent-soft: #e9ebfa;
+
+  /* Word types (noun, phrasal verb, idiom…) */
+  --color-success-soft: #d9f2ea;
+  --color-success-ink: #0f5c4a;
+
+  /* Radii */
+  --radius-card: 1.25rem;
+  --radius-panel: 1.5rem;
+
+  /* Extra breakpoints: small phones (360px) and very large screens (1920px) */
+  --breakpoint-xs: 22.5rem;
+  --breakpoint-3xl: 120rem;
+}
+
+/* Fonts come from next/font (src/lib/fonts.ts) as CSS variables. */
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, 'Times New Roman', serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+
+  /* One visible focus style for keyboard users, everywhere. */
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-highlight;
+  }
+
+  ::selection {
+    @apply bg-highlight text-ink;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
