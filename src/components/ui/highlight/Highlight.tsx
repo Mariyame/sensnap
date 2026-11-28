@@ -18,7 +18,7 @@ export function Highlight({ variant = 'marker', className, ...props }: Highlight
         'text-inherit',
         variant === 'marker' && 'rounded-md bg-highlight px-1.5 py-px',
         variant === 'underline' &&
-          'bg-[linear-gradient(transparent_55%,var(--color-highlight)_55%)] bg-transparent px-1',
+          'bg-transparent bg-[linear-gradient(transparent_55%,var(--color-highlight)_55%)] px-1',
         className,
       )}
       {...props}

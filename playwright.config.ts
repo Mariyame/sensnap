@@ -18,11 +18,20 @@ export default defineConfig({
     trace: 'on-first-retry',
   },
   projects: [
-    { name: 'phone-small', use: { ...devices['Galaxy S9+'], viewport: { width: 360, height: 740 } } },
+    {
+      name: 'phone-small',
+      use: { ...devices['Galaxy S9+'], viewport: { width: 360, height: 740 } },
+    },
     { name: 'phone', use: { ...devices['iPhone 13'] } },
     { name: 'tablet', use: { ...devices['iPad (gen 7)'] } },
-    { name: 'laptop', use: { ...devices['Desktop Chrome'], viewport: { width: 1366, height: 768 } } },
-    { name: 'desktop', use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 1080 } } },
+    {
+      name: 'laptop',
+      use: { ...devices['Desktop Chrome'], viewport: { width: 1366, height: 768 } },
+    },
+    {
+      name: 'desktop',
+      use: { ...devices['Desktop Chrome'], viewport: { width: 1920, height: 1080 } },
+    },
   ],
   webServer: {
     command: 'npm run build && npm run start',

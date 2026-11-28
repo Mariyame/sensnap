@@ -16,7 +16,9 @@ describe('Landing page sections', () => {
   it('explains the three steps in order', () => {
     render(<HowItWorks />);
 
-    const steps = screen.getAllByRole('heading', { level: 3 }).map((heading) => heading.textContent);
+    const steps = screen
+      .getAllByRole('heading', { level: 3 })
+      .map((heading) => heading.textContent);
     expect(steps).toEqual(['Bring your text', 'Select the word', 'Get the meaning that fits']);
   });
 

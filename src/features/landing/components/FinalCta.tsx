@@ -11,7 +11,8 @@ export function FinalCta() {
             Stuck on a word right now?
           </Heading>
           <p className="text-lg leading-relaxed text-paper/80">
-            Snap the page or paste the text, select the word, and see what it means in that sentence.
+            Snap the page or paste the text, select the word, and see what it means in that
+            sentence.
           </p>
         </div>
         <Link href="/learn" className={buttonVariants({ variant: 'highlight', size: 'lg' })}>

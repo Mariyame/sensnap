@@ -37,7 +37,10 @@ export function LearnWorkspace({ story }: LearnWorkspaceProps) {
 
   return (
     <div className="flex flex-col gap-6 lg:flex-row lg:items-start">
-      <section aria-labelledby="your-text-title" className="flex min-w-0 flex-col gap-4 lg:flex-[1_1_420px]">
+      <section
+        aria-labelledby="your-text-title"
+        className="flex min-w-0 flex-col gap-4 lg:flex-[1_1_420px]"
+      >
         <div className="flex items-center justify-between gap-3">
           <h1 id="your-text-title" className="text-[0.9375rem] font-semibold text-muted">
             Your text · {story.title}
@@ -47,7 +50,11 @@ export function LearnWorkspace({ story }: LearnWorkspaceProps) {
           </Link>
         </div>
         <div className="rounded-panel border border-line bg-surface p-5 sm:p-8">
-          <SelectablePassage segments={story.segments} selectedId={selectedId} onSelect={setSelectedId} />
+          <SelectablePassage
+            segments={story.segments}
+            selectedId={selectedId}
+            onSelect={setSelectedId}
+          />
         </div>
         <p className="flex items-center gap-2.5 rounded-xl bg-sand px-4 py-3 text-sm text-muted">
           <InfoIcon className="shrink-0 text-accent" width={18} height={18} />

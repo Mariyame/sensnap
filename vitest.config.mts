@@ -17,7 +17,12 @@ export default defineConfig({
     coverage: {
       provider: 'v8',
       include: ['src/**/*.{ts,tsx}'],
-      exclude: ['src/**/*.test.{ts,tsx}', 'src/**/index.ts', 'src/app/layout.tsx', 'src/lib/fonts.ts'],
+      exclude: [
+        'src/**/*.test.{ts,tsx}',
+        'src/**/index.ts',
+        'src/app/layout.tsx',
+        'src/lib/fonts.ts',
+      ],
     },
   },
 });

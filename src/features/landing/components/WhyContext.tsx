@@ -48,15 +48,21 @@ export function WhyContext() {
             “Sara spent all night polishing her <Highlight>pitch</Highlight> for the new client.”
           </p>
           <div className="flex flex-col gap-2">
-            <span className="text-xs font-semibold tracking-[0.08em] text-subtle uppercase">Meaning here</span>
+            <span className="text-xs font-semibold tracking-[0.08em] text-subtle uppercase">
+              Meaning here
+            </span>
             <p className="text-lg leading-normal font-medium">
               A short talk that tries to persuade someone to buy, invest or agree.
             </p>
           </div>
           <p className="flex flex-wrap items-center gap-2 text-sm text-muted">
             Clues in your text:
-            <span className="rounded-full bg-accent-soft px-2.5 py-1 font-medium text-accent-strong">polishing</span>
-            <span className="rounded-full bg-accent-soft px-2.5 py-1 font-medium text-accent-strong">new client</span>
+            <span className="rounded-full bg-accent-soft px-2.5 py-1 font-medium text-accent-strong">
+              polishing
+            </span>
+            <span className="rounded-full bg-accent-soft px-2.5 py-1 font-medium text-accent-strong">
+              new client
+            </span>
           </p>
         </div>
       </div>

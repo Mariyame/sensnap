@@ -14,7 +14,11 @@ const resultParts = [
 
 export function InsideResult() {
   return (
-    <section id="inside-a-result" aria-labelledby="inside-a-result-title" className="scroll-mt-6 border-y border-line bg-surface">
+    <section
+      id="inside-a-result"
+      aria-labelledby="inside-a-result-title"
+      className="scroll-mt-6 border-y border-line bg-surface"
+    >
       <Container className="grid items-center gap-14 py-20 lg:grid-cols-2 lg:py-24">
         <div className="flex flex-col gap-5">
           <SectionEyebrow>Inside a result</SectionEyebrow>

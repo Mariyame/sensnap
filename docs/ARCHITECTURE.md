@@ -56,11 +56,11 @@ Folders in brackets, like `(app)`, are route groups: they share a layout without
 
 ## Where new things go
 
-| I want to add…                     | Put it in                                       |
-| ---------------------------------- | ----------------------------------------------- |
-| A page                             | `src/app/<route>/page.tsx` + an entry in `config/routes.ts` |
-| A reusable visual component        | `src/components/ui/<name>/`                     |
-| Something specific to one feature  | `src/features/<feature>/`                       |
-| A call to the LLM or another API   | `src/services/`                                 |
-| A pure helper used in many places  | `src/lib/`                                      |
-| A colour, font or radius           | `src/app/globals.css` (`@theme`)                |
+| I want to add…                    | Put it in                                                   |
+| --------------------------------- | ----------------------------------------------------------- |
+| A page                            | `src/app/<route>/page.tsx` + an entry in `config/routes.ts` |
+| A reusable visual component       | `src/components/ui/<name>/`                                 |
+| Something specific to one feature | `src/features/<feature>/`                                   |
+| A call to the LLM or another API  | `src/services/`                                             |
+| A pure helper used in many places | `src/lib/`                                                  |
+| A colour, font or radius          | `src/app/globals.css` (`@theme`)                            |

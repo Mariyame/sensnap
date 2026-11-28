@@ -14,8 +14,18 @@ type AudioClipListProps = {
 
 /** Heights of the bars of the small sound wave shown while a clip plays. */
 const waveBars = [
-  'h-[6px]', 'h-[14px]', 'h-[10px]', 'h-[18px]', 'h-[8px]', 'h-[15px]',
-  'h-[11px]', 'h-[6px]', 'h-[13px]', 'h-[9px]', 'h-[16px]', 'h-[7px]',
+  'h-[6px]',
+  'h-[14px]',
+  'h-[10px]',
+  'h-[18px]',
+  'h-[8px]',
+  'h-[15px]',
+  'h-[11px]',
+  'h-[6px]',
+  'h-[13px]',
+  'h-[9px]',
+  'h-[16px]',
+  'h-[7px]',
 ];
 
 /**
@@ -27,7 +37,10 @@ export function AudioClipList({ clips }: AudioClipListProps) {
   const headingId = useId();
 
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-3.5 border-t border-dashed border-line-strong pt-5">
+    <section
+      aria-labelledby={headingId}
+      className="flex flex-col gap-3.5 border-t border-dashed border-line-strong pt-5"
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 id={headingId} className="text-[1.0625rem] font-semibold">
           Hear it in use
@@ -52,10 +65,16 @@ export function AudioClipList({ clips }: AudioClipListProps) {
                 onClick={() => setPlayingIndex(isPlaying ? null : index)}
                 className={cn(
                   'flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full',
-                  isPlaying ? 'bg-accent text-white' : 'border border-line-strong bg-surface text-ink',
+                  isPlaying
+                    ? 'bg-accent text-white'
+                    : 'border border-line-strong bg-surface text-ink',
                 )}
               >
-                {isPlaying ? <PauseIcon width={18} height={18} /> : <PlayIcon width={18} height={18} />}
+                {isPlaying ? (
+                  <PauseIcon width={18} height={18} />
+                ) : (
+                  <PlayIcon width={18} height={18} />
+                )}
               </button>
               <div className="flex min-w-0 flex-1 flex-col gap-1.5">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-subtle">

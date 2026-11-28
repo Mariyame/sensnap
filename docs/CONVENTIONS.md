@@ -5,19 +5,19 @@ option over the shorter one.
 
 ## Naming
 
-| What                     | Convention                       | Example                           |
-| ------------------------ | -------------------------------- | --------------------------------- |
-| Component files          | PascalCase                       | `Button.tsx`, `MeaningCard.tsx`   |
-| Component folders        | kebab-case                       | `components/ui/button/`           |
-| Other files              | kebab-case                       | `json-ld.tsx`, `site.ts`          |
-| Hooks                    | `use` + PascalCase               | `useWordSelection.ts`             |
-| Test files               | same name + `.test`              | `Button.test.tsx`                 |
-| E2E test files           | kebab-case + `.spec`             | `tests/e2e/seo.spec.ts`           |
-| Components and types     | PascalCase                       | `MeaningCard`, `PageSeo`          |
-| Functions and variables  | camelCase, verbs for functions   | `createPageMetadata`, `isSaved`   |
-| Booleans                 | `is`, `has`, `can`, `should`     | `isLoading`, `hasError`           |
-| Constants                | camelCase (UPPER_CASE only for env-like values) | `siteConfig`, `PORT` |
-| Routes (URLs)            | kebab-case                       | `/my-words`                       |
+| What                    | Convention                                      | Example                         |
+| ----------------------- | ----------------------------------------------- | ------------------------------- |
+| Component files         | PascalCase                                      | `Button.tsx`, `MeaningCard.tsx` |
+| Component folders       | kebab-case                                      | `components/ui/button/`         |
+| Other files             | kebab-case                                      | `json-ld.tsx`, `site.ts`        |
+| Hooks                   | `use` + PascalCase                              | `useWordSelection.ts`           |
+| Test files              | same name + `.test`                             | `Button.test.tsx`               |
+| E2E test files          | kebab-case + `.spec`                            | `tests/e2e/seo.spec.ts`         |
+| Components and types    | PascalCase                                      | `MeaningCard`, `PageSeo`        |
+| Functions and variables | camelCase, verbs for functions                  | `createPageMetadata`, `isSaved` |
+| Booleans                | `is`, `has`, `can`, `should`                    | `isLoading`, `hasError`         |
+| Constants               | camelCase (UPPER_CASE only for env-like values) | `siteConfig`, `PORT`            |
+| Routes (URLs)           | kebab-case                                      | `/my-words`                     |
 
 ## Components
 

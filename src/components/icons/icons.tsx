@@ -23,7 +23,14 @@ function lineIconProps(props: IconProps): IconProps {
 }
 
 function solidIconProps(props: IconProps): IconProps {
-  return { width: 20, height: 20, viewBox: '0 0 24 24', fill: 'currentColor', 'aria-hidden': true, ...props };
+  return {
+    width: 20,
+    height: 20,
+    viewBox: '0 0 24 24',
+    fill: 'currentColor',
+    'aria-hidden': true,
+    ...props,
+  };
 }
 
 export function LinesIcon(props: IconProps) {

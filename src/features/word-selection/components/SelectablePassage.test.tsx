@@ -34,9 +34,7 @@ describe('SelectablePassage', () => {
   });
 
   it('marks the selected expression as pressed', () => {
-    render(
-      <SelectablePassage segments={segments} selectedId="fell-through" onSelect={vi.fn()} />,
-    );
+    render(<SelectablePassage segments={segments} selectedId="fell-through" onSelect={vi.fn()} />);
 
     expect(screen.getByRole('button', { name: 'fell through' })).toHaveAttribute(
       'aria-pressed',

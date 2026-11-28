@@ -34,9 +34,6 @@ export function Container({
   ...props
 }: ContainerProps) {
   return (
-    <Component
-      className={cn('mx-auto w-full', sidePadding, widths[width], className)}
-      {...props}
-    />
+    <Component className={cn('mx-auto w-full', sidePadding, widths[width], className)} {...props} />
   );
 }

@@ -35,10 +35,22 @@ export function ScanPanel() {
   return (
     <div className="flex flex-col items-center gap-5 rounded-panel bg-ink p-6 text-paper sm:p-8">
       <div className="relative flex h-60 w-full max-w-md items-center justify-center rounded-2xl bg-ink-soft">
-        <span aria-hidden="true" className={`${corner} top-4 left-4 rounded-tl-md border-t-[3px] border-l-[3px]`} />
-        <span aria-hidden="true" className={`${corner} top-4 right-4 rounded-tr-md border-t-[3px] border-r-[3px]`} />
-        <span aria-hidden="true" className={`${corner} bottom-4 left-4 rounded-bl-md border-b-[3px] border-l-[3px]`} />
-        <span aria-hidden="true" className={`${corner} right-4 bottom-4 rounded-br-md border-r-[3px] border-b-[3px]`} />
+        <span
+          aria-hidden="true"
+          className={`${corner} top-4 left-4 rounded-tl-md border-t-[3px] border-l-[3px]`}
+        />
+        <span
+          aria-hidden="true"
+          className={`${corner} top-4 right-4 rounded-tr-md border-t-[3px] border-r-[3px]`}
+        />
+        <span
+          aria-hidden="true"
+          className={`${corner} bottom-4 left-4 rounded-bl-md border-b-[3px] border-l-[3px]`}
+        />
+        <span
+          aria-hidden="true"
+          className={`${corner} right-4 bottom-4 rounded-br-md border-r-[3px] border-b-[3px]`}
+        />
         <span className="text-[0.9375rem] text-paper/80">Point your camera at the page</span>
       </div>
       <Button variant="highlight">Start camera</Button>

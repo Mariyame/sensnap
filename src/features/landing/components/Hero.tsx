@@ -19,9 +19,9 @@ export function Hero() {
           The meaning that fits <Highlight variant="underline">your sentence</Highlight>.
         </Heading>
         <p className="max-w-xl text-lg leading-relaxed text-muted sm:text-[1.1875rem]">
-          Snap a photo of a page, or type or paste a text. Select the word or idiom you’re stuck
-          on. Sensnap explains what it means right there, with a clear explanation, an example and
-          a picture. No list of twenty definitions to choose from.
+          Snap a photo of a page, or type or paste a text. Select the word or idiom you’re stuck on.
+          Sensnap explains what it means right there, with a clear explanation, an example and a
+          picture. No list of twenty definitions to choose from.
         </p>
         <div className="flex flex-wrap gap-3">
           <Link href="/learn" className={buttonVariants({ size: 'lg' })}>

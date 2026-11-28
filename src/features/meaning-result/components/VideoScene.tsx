@@ -28,7 +28,10 @@ export function VideoScene({ scenario }: VideoSceneProps) {
   }
 
   return (
-    <section aria-labelledby={headingId} className="flex flex-col gap-3.5 border-t border-dashed border-line-strong pt-5">
+    <section
+      aria-labelledby={headingId}
+      className="flex flex-col gap-3.5 border-t border-dashed border-line-strong pt-5"
+    >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h3 id={headingId} className="text-[1.0625rem] font-semibold">
           See it in a scene
@@ -63,7 +66,10 @@ export function VideoScene({ scenario }: VideoSceneProps) {
             {scenario.shots.map((shot, index) => (
               <span
                 key={shot.time}
-                className={cn('h-1 rounded-sm', index <= shotIndex ? 'bg-highlight' : 'bg-white/25')}
+                className={cn(
+                  'h-1 rounded-sm',
+                  index <= shotIndex ? 'bg-highlight' : 'bg-white/25',
+                )}
               />
             ))}
           </div>
@@ -82,7 +88,9 @@ export function VideoScene({ scenario }: VideoSceneProps) {
                 onClick={() => setShotIndex(index)}
                 className={cn(
                   'flex w-full cursor-pointer flex-col gap-1.5 rounded-xl border-2 px-3.5 py-3 text-left',
-                  isCurrent ? 'border-ink bg-surface' : 'border-transparent bg-sand hover:bg-sand-strong',
+                  isCurrent
+                    ? 'border-ink bg-surface'
+                    : 'border-transparent bg-sand hover:bg-sand-strong',
                 )}
               >
                 <span className="text-xs font-semibold text-subtle">

@@ -2,10 +2,10 @@
 
 Two kinds of tests, each with its own tool.
 
-| Kind                  | Tool                          | Where                      | Run with            |
-| --------------------- | ----------------------------- | -------------------------- | ------------------- |
-| Unit and component    | Vitest + Testing Library      | next to the code: `*.test.ts(x)` | `npm test`    |
-| End-to-end            | Playwright, 5 screen sizes    | `tests/e2e/*.spec.ts`      | `npm run test:e2e`  |
+| Kind               | Tool                       | Where                            | Run with           |
+| ------------------ | -------------------------- | -------------------------------- | ------------------ |
+| Unit and component | Vitest + Testing Library   | next to the code: `*.test.ts(x)` | `npm test`         |
+| End-to-end         | Playwright, 5 screen sizes | `tests/e2e/*.spec.ts`            | `npm run test:e2e` |
 
 ## What to test
 

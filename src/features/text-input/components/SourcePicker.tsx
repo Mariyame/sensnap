@@ -41,7 +41,9 @@ export function SourcePicker() {
               onClick={() => setActiveSource(id)}
               className={cn(
                 'flex min-h-11 cursor-pointer flex-col items-start gap-1 rounded-2xl border-2 px-5 py-4 text-left transition-colors',
-                isActive ? 'border-ink bg-surface' : 'border-transparent bg-sand hover:bg-sand-strong',
+                isActive
+                  ? 'border-ink bg-surface'
+                  : 'border-transparent bg-sand hover:bg-sand-strong',
               )}
             >
               <span className="flex items-center gap-2 font-semibold">

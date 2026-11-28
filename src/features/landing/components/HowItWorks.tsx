@@ -27,7 +27,11 @@ const steps = [
 
 export function HowItWorks() {
   return (
-    <section id="how-it-works" aria-labelledby="how-it-works-title" className="scroll-mt-6 border-y border-line bg-surface">
+    <section
+      id="how-it-works"
+      aria-labelledby="how-it-works-title"
+      className="scroll-mt-6 border-y border-line bg-surface"
+    >
       <Container className="flex flex-col gap-12 py-20 lg:py-24">
         <div className="flex max-w-2xl flex-col gap-3">
           <SectionEyebrow>How it works</SectionEyebrow>
@@ -37,7 +41,10 @@ export function HowItWorks() {
         </div>
         <ol className="grid gap-6 md:grid-cols-3">
           {steps.map(({ title, text, Icon, isHighlighted }, index) => (
-            <li key={title} className="flex flex-col gap-4 rounded-card border border-line bg-paper p-7">
+            <li
+              key={title}
+              className="flex flex-col gap-4 rounded-card border border-line bg-paper p-7"
+            >
               <div className="flex items-center justify-between">
                 <span
                   className={cn(
@@ -47,7 +54,10 @@ export function HowItWorks() {
                 >
                   <Icon width={26} height={26} />
                 </span>
-                <span aria-hidden="true" className="font-display text-4xl font-semibold text-line-strong">
+                <span
+                  aria-hidden="true"
+                  className="font-display text-4xl font-semibold text-line-strong"
+                >
                   {index + 1}
                 </span>
               </div>

@@ -25,7 +25,10 @@ export function MeaningPanel({ meaning, isSaved, onToggleSave }: MeaningPanelPro
       <header className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex flex-col gap-2">
           <div className="flex flex-wrap items-baseline gap-2.5">
-            <h2 id="meaning-title" className="font-display text-3xl leading-tight font-semibold sm:text-[2.125rem]">
+            <h2
+              id="meaning-title"
+              className="font-display text-3xl leading-tight font-semibold sm:text-[2.125rem]"
+            >
               {meaning.term}
             </h2>
             <Badge tone={badgeToneFor(meaning.type)}>{meaning.type}</Badge>

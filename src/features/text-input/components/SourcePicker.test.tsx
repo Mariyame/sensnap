@@ -8,7 +8,10 @@ describe('SourcePicker', () => {
   it('starts with the text box', () => {
     render(<SourcePicker />);
 
-    expect(screen.getByRole('tab', { name: /Type or paste/ })).toHaveAttribute('aria-selected', 'true');
+    expect(screen.getByRole('tab', { name: /Type or paste/ })).toHaveAttribute(
+      'aria-selected',
+      'true',
+    );
     expect(screen.getByLabelText('Your text')).toBeInTheDocument();
   });
 
@@ -32,6 +35,9 @@ describe('SourcePicker', () => {
   it('links Continue to the next step', () => {
     render(<SourcePicker />);
 
-    expect(screen.getByRole('link', { name: 'Continue' })).toHaveAttribute('href', '/learn/example');
+    expect(screen.getByRole('link', { name: 'Continue' })).toHaveAttribute(
+      'href',
+      '/learn/example',
+    );
   });
 });

@@ -21,10 +21,10 @@ npm run dev            # http://localhost:3000
 
 Pages:
 
-| Route            | Screen                                                        |
-| ---------------- | ------------------------------------------------------------- |
-| `/`              | Landing page                                                  |
-| `/learn`         | Start: type, paste, snap or upload a text                     |
+| Route            | Screen                                                               |
+| ---------------- | -------------------------------------------------------------------- |
+| `/`              | Landing page                                                         |
+| `/learn`         | Start: type, paste, snap or upload a text                            |
 | `/learn/example` | Meaning in context, on an example story (until the LLM is connected) |
 
 ## Scripts
